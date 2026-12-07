@@ -1,6 +1,0 @@
-{
-  "rewrites": [
-    { "source": "/pixel-homestead", "destination": "/index.html" },
-    { "source": "/pixel-homestead/", "destination": "/index.html" }
-  ]
-}
